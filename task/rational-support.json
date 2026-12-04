@@ -1,0 +1,33 @@
+{
+  "supports": [
+    [
+      "crate",
+      "lo",
+      1,
+      3
+    ],
+    [
+      "crate",
+      "hi",
+      2,
+      3
+    ]
+  ],
+  "weights": {
+    "crate": 15
+  },
+  "limits": {
+    "lo": 11,
+    "hi": 9
+  },
+  "commands": [
+    [
+      "remove",
+      "hi"
+    ],
+    [
+      "brace",
+      "crate"
+    ]
+  ]
+}
